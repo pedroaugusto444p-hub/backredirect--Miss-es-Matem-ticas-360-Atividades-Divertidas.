@@ -58,7 +58,7 @@ export default function CheckoutPage() {
           <a href="/" className="flex items-center gap-2 text-neutral-600 hover:text-neutral-900 transition-colors text-sm font-bold uppercase">
             <ArrowLeft className="w-4 h-4" /> Voltar
           </a>
-          <span className="font-black text-emerald-600 text-lg tracking-tight uppercase">Matemática no Mundo dos Blocos</span>
+          <span className="font-black text-red-700 text-lg tracking-tight uppercase">Kit Sublimação Natal</span>
           <div className="flex items-center gap-1.5 text-xs text-neutral-500 font-semibold bg-neutral-100 px-3 py-1.5 rounded-full">
             <ShieldCheck className="w-4 h-4 text-emerald-600" /> Seguro
           </div>
@@ -86,11 +86,11 @@ export default function CheckoutPage() {
               {/* Price Banner */}
               <div className="bg-emerald-50 rounded-xl p-4 flex justify-between items-center border border-emerald-200/50">
                 <div>
-                  <p className="text-xs font-bold text-emerald-800 uppercase tracking-wider">Valor com Desconto de Saída</p>
-                  <p className="text-xs text-emerald-700">Matemática no Mundo dos Blocos (360+ Atividades em PDF)</p>
+                  <p className="text-xs font-bold text-emerald-800 uppercase tracking-wider">Plano Completo (76% OFF)</p>
+                  <p className="text-xs text-emerald-700">Kit Sublimação Natal 2026 (6 Módulos + 4 Bônus)</p>
                 </div>
                 <div className="text-right">
-                  <p className="text-2xl font-black text-emerald-600">R$ 7,00</p>
+                  <p className="text-2xl font-black text-emerald-600">R$ 7,30</p>
                 </div>
               </div>
 
@@ -202,14 +202,14 @@ export default function CheckoutPage() {
               </div>
 
               <p className="text-neutral-600 text-sm md:text-base leading-relaxed max-w-sm mx-auto">
-                Parabéns! Seu acesso imediato ao material <span className="font-bold text-neutral-900">Matemática no Mundo dos Blocos</span> com mais de 360 atividades em PDF e bônus já está liberado.
+                Parabéns! Seu acesso imediato ao <span className="font-bold text-neutral-900">Kit Sublimação Natal 2026</span> (6 módulos + 4 bônus especiais) já está liberado.
               </p>
 
               <div className="bg-neutral-50 border border-neutral-100 rounded-xl p-5 text-left space-y-3">
                 <p className="text-xs font-bold text-neutral-400 uppercase tracking-wider">Seus dados de acesso:</p>
                 <div className="space-y-1 text-sm text-neutral-700 font-medium">
                   <p>🔑 <span className="text-neutral-500">Usuário:</span> {navigator.userAgent.includes("Chrome") ? "seu-email@exemplo.com" : "cadastrado@pix.com"}</p>
-                  <p>📦 <span className="text-neutral-500">Conteúdo:</span> Matemática no Mundo dos Blocos - Kit Completo PDF</p>
+                  <p>🎁 <span className="text-neutral-500">Conteúdo:</span> Kit Sublimação Natal 2026 - Plano Completo</p>
                 </div>
               </div>
 
@@ -218,14 +218,17 @@ export default function CheckoutPage() {
                   href="#"
                   onClick={(e) => {
                     e.preventDefault();
-                    alert("Acesso liberado! Os arquivos em PDF foram enviados para seu e-mail cadastrado.");
+                    toast({
+                      title: "Acesso liberado!",
+                      description: "Os arquivos digitais foram enviados para seu e-mail cadastrado.",
+                    });
                   }}
                   className="w-full h-14 bg-emerald-600 hover:bg-emerald-700 text-white font-black text-lg rounded-xl flex items-center justify-center gap-2 shadow-lg transition-all active:scale-[0.98] cursor-pointer"
                 >
-                  🚀 BAIXAR MEUS ARQUIVOS PDF AGORA
+                  🚀 BAIXAR MINHA COLEÇÃO AGORA
                 </a>
                 <p className="text-xs text-neutral-400 mt-3">
-                  * Você também receberá uma cópia do link de download em seu e-mail e WhatsApp.
+                  * Você também receberá uma cópia do link de download em seu e-mail.
                 </p>
               </div>
             </motion.div>
@@ -235,8 +238,8 @@ export default function CheckoutPage() {
 
       <footer className="bg-neutral-100 border-t border-neutral-200 py-6 mt-8">
         <div className="container mx-auto px-4 text-center text-xs text-neutral-400 space-y-2">
-          <p>&copy; 2026 Matemática no Mundo dos Blocos. Todos os direitos reservados.</p>
-          <p>Dúvidas? Entre em contato com nosso suporte via WhatsApp.</p>
+          <p>&copy; 2026 Kit Sublimação Natal. Todos os direitos reservados.</p>
+          <p>Dúvidas? Entre em contato com nosso suporte.</p>
         </div>
       </footer>
     </div>
